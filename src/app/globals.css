@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-arcade-bg: var(--arcade-bg);
+  --color-arcade-panel: var(--arcade-panel);
+  --color-arcade-green: var(--arcade-green);
+  --color-arcade-amber: var(--arcade-amber);
+  --color-arcade-magenta: var(--arcade-magenta);
+  --color-arcade-cyan: var(--arcade-cyan);
+  --color-arcade-text: var(--arcade-text);
+  --color-arcade-muted: var(--arcade-muted);
+  --color-arcade-border: var(--arcade-border);
+
+  --font-arcade: var(--font-press-start), monospace;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-diary: var(--font-patrick-hand), cursive, sans-serif;
+}
+
+:root,
+[data-theme="arcade"] {
+  --arcade-bg: #140B18;
+  --arcade-panel: #1E1124;
+  --arcade-green: #FF6EC7;
+  --arcade-amber: #FFD166;
+  --arcade-magenta: #C77DFF;
+  --arcade-cyan: #72EFDD;
+  --arcade-text: #FFF0F6;
+  --arcade-muted: #C7A8D4;
+  --arcade-border: #462654;
+}
+
+/* Coquette Diary Theme — warm cream dotted journal, blush notes & cocoa ink */
+[data-theme="diary"] {
+  --arcade-bg: #FBF3E8;
+  --arcade-panel: #F8DDE4;
+  --arcade-green: #C95B7E;
+  --arcade-amber: #B06C3B;
+  --arcade-magenta: #9E5676;
+  --arcade-cyan: #5C8354;
+  --arcade-text: #4A332D;
+  --arcade-muted: #7D6159;
+  --arcade-border: #DFBAC3;
+  font-family: var(--font-diary);
+  font-size: 16px;
+}
+
+html,
+body {
+  background-color: var(--arcade-bg);
+  color: var(--arcade-text);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Sharp corners and retro pixel borders (Arcade) */
+.pixel-border {
+  border: 2px solid var(--arcade-green);
+  border-radius: 0;
+  box-shadow:
+    0 0 0 2px var(--arcade-bg),
+    4px 4px 0 0 rgba(255, 110, 199, 0.28);
+}
+
+.pixel-border-amber {
+  border: 2px solid var(--arcade-amber);
+  border-radius: 0;
+  box-shadow:
+    0 0 0 2px var(--arcade-bg),
+    4px 4px 0 0 rgba(255, 209, 102, 0.28);
+}
+
+.pixel-border-magenta {
+  border: 2px solid var(--arcade-magenta);
+  border-radius: 0;
+  box-shadow:
+    0 0 0 2px var(--arcade-bg),
+    4px 4px 0 0 rgba(199, 125, 255, 0.28);
+}
+
+.pixel-border-cyan {
+  border: 2px solid var(--arcade-cyan);
+  border-radius: 0;
+  box-shadow:
+    0 0 0 2px var(--arcade-bg),
+    4px 4px 0 0 rgba(114, 239, 221, 0.28);
+}
+
+/* Coquette Diary overrides: dotted journal paper, soft sticker cards, cocoa ink */
+[data-theme="diary"] .font-arcade {
+  font-family: var(--font-diary);
+  letter-spacing: 0.03em;
+  font-weight: 700;
+}
+
+[data-theme="diary"] .diary-paper {
+  background-color: #FBF3E8;
+  background-image: radial-gradient(#DFC5B8 1.2px, transparent 1.2px);
+  background-size: 16px 16px;
+}
+
+[data-theme="diary"] .pixel-border,
+[data-theme="diary"] .pixel-border-amber,
+[data-theme="diary"] .pixel-border-magenta,
+[data-theme="diary"] .pixel-border-cyan {
+  border: 2px solid #4A332D;
+  border-radius: 10px;
+  box-shadow: 3px 3px 0 0 rgba(201, 91, 126, 0.28);
+}
+
+[data-theme="diary"] .scanlines {
+  display: none;
+}
+
+[data-theme="diary"] .glow-green,
+[data-theme="diary"] .glow-amber,
+[data-theme="diary"] .glow-magenta,
+[data-theme="diary"] .glow-cyan {
+  text-shadow: none;
+}
+
+/* Pink gingham washi tape accent for Coquette Diary */
+.diary-washi {
+  background-color: #F6CFD9;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.45) 50%, transparent 50%),
+    linear-gradient(rgba(255, 255, 255, 0.45) 50%, transparent 50%);
+  background-size: 10px 10px;
+}
+
+/* Subtle CRT scanline overlay — never obscures readability */
+.scanlines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0) 0px,
+    rgba(255, 255, 255, 0) 2px,
+    rgba(10, 4, 14, 0.16) 3px,
+    rgba(10, 4, 14, 0.16) 4px
+  );
+  pointer-events: none;
+}
+
+/* Soft pastel neon text glow */
+.glow-green {
+  text-shadow: 0 0 10px rgba(255, 110, 199, 0.5);
+}
+
+.glow-amber {
+  text-shadow: 0 0 10px rgba(255, 209, 102, 0.45);
+}
+
+.glow-magenta {
+  text-shadow: 0 0 10px rgba(199, 125, 255, 0.5);
+}
+
+.glow-cyan {
+  text-shadow: 0 0 10px rgba(114, 239, 221, 0.45);
+}
+
+/* Gentle arcade blink (no rapid flashing) */
+@keyframes arcade-blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0.3;
+  }
+}
+
+.animate-arcade-blink {
+  animation: arcade-blink 1.2s steps(2, start) infinite;
+}
+
+/* Respect prefers-reduced-motion: no flicker, shake, or blink */
+@media (prefers-reduced-motion: reduce) {
+  .animate-arcade-blink {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+/* Hide scrollbars while preserving scrollability */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
