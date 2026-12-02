@@ -152,7 +152,7 @@ export function StageBonusRound({ stats }: StageProps) {
           </>
         ) : (
           <p className="mt-2 text-sm text-arcade-text">
-            No peak day recorded yet — your next coding session sets the record!
+            No peak day recorded yet, your next coding session sets the record!
           </p>
         )}
       </div>
@@ -171,7 +171,7 @@ export function StageBonusRound({ stats }: StageProps) {
           </>
         ) : (
           <p className="mt-2 text-sm text-arcade-text">
-            No monthly high score yet — ready when you are!
+            No monthly high score yet, ready when you are!
           </p>
         )}
       </div>

@@ -68,8 +68,8 @@ export async function GET(req: NextRequest) {
         cyan: "#72EFDD",
         border: "#FF6EC7",
         divider: "#462654",
-        subtitle: "GIRLS IN TECH ARCADE CARD",
-        footerLeft: "> GIRLS IN TECH // PRESS START",
+        subtitle: "TERMINAL ARCADE SCORE CARD",
+        footerLeft: "> INSERT COIN TO CONTINUE",
       };
 
   return new ImageResponse(
@@ -268,7 +268,7 @@ export async function GET(req: NextRequest) {
           <div style={{ display: "flex", flexWrap: "wrap", gap: "16px" }}>
             {achievements.length === 0 ? (
               <span style={{ fontSize: "24px", color: palette.muted }}>
-                NEW CHALLENGER — READY FOR PLAYER 1&apos;S FIRST BADGE
+                NEW CHALLENGER: READY FOR PLAYER 1&apos;S FIRST BADGE
               </span>
             ) : (
               achievements.map((badge) => (

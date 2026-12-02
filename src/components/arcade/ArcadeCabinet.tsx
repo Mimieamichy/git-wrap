@@ -11,7 +11,7 @@ interface ArcadeCabinetProps {
 
 /**
  * Responsive shell supporting both themes:
- * - "arcade": Girls in Tech Pastel Cyber Arcade cabinet
+ * - "arcade": Pastel Cyber Arcade cabinet
  * - "diary": Coquette Diary dotted journal with ribbon bookmark
  */
 export function ArcadeCabinet({ theme, children }: ArcadeCabinetProps) {
@@ -52,7 +52,7 @@ export function ArcadeCabinet({ theme, children }: ArcadeCabinetProps) {
             }`}
           >
             <span className="font-arcade text-[10px] tracking-wider text-arcade-green glow-green">
-              {isDiary ? "♡ MY CODE DIARY ♡" : "GIRLS IN TECH // 01"}
+              {isDiary ? "♡ MY CODE DIARY ♡" : "ARCADE-CAB // 01"}
             </span>
             <div className="flex items-center gap-1.5" aria-hidden="true">
               {isDiary ? (

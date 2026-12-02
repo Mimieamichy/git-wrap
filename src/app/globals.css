@@ -29,7 +29,7 @@
   --arcade-border: #462654;
 }
 
-/* Coquette Diary Theme — warm cream dotted journal, blush notes & cocoa ink */
+/* Coquette Diary Theme: warm cream dotted journal, blush notes & cocoa ink */
 [data-theme="diary"] {
   --arcade-bg: #FBF3E8;
   --arcade-panel: #F8DDE4;
@@ -129,7 +129,7 @@ body {
   background-size: 10px 10px;
 }
 
-/* Subtle CRT scanline overlay — never obscures readability */
+/* Subtle CRT scanline overlay (never obscures readability) */
 .scanlines {
   background-image: repeating-linear-gradient(
     to bottom,

@@ -5,7 +5,7 @@ import type {
 } from "@/types/github-wrap";
 
 /**
- * GITHUB WRAP — GAME RULES CONFIG
+ * GITHUB WRAP: GAME RULES CONFIG
  *
  * All XP weights, level formulas, achievement thresholds, character class
  * rules, and story playback timings live in this single file so you can
@@ -154,7 +154,7 @@ export const CHARACTER_CLASSES: Record<CharacterClassId, CharacterClass> = {
     name: "ALL-ROUNDER",
     tagline: "BALANCED ARCADE HERO",
     flavorText:
-      "Commits, PRs, reviews, and issues — you play every role on the cabinet.",
+      "Commits, PRs, reviews, and issues: you play every role on the cabinet.",
     accentColor: "amber",
   },
 };

@@ -23,7 +23,7 @@ const patrickHand = Patrick_Hand({
 });
 
 export const metadata: Metadata = {
-  title: "GITHUB WRAP // GIRLS IN TECH",
+  title: "GITHUB WRAP // TERMINAL ARCADE",
   description:
     "Your year on GitHub, reimagined as a Pastel Cyber Arcade or Coquette Diary recap.",
 };

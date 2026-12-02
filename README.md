@@ -14,7 +14,7 @@ Turn your year on GitHub (1 January to now) into a 10-stage animated story recap
 
 ## Privacy & Security
 
-- Requests **only** `read:user` scope — never `repo`.
+- Requests **only** `read:user` scope, never `repo`.
 - OAuth access tokens stay server-side in encrypted Auth.js JWT cookies and are never exposed to client components.
 - Public repositories only (`privacy: PUBLIC` + server-side `!isPrivate` filter); private repository names and details are excluded from all stages and share cards.
 
@@ -61,10 +61,10 @@ Open [http://localhost:3000](http://localhost:3000) and click **`> PRESS START`*
 
 ## Scripts
 
-- `npm run dev` — Start Next.js development server
-- `npm test` — Run Vitest unit tests
-- `npm run typecheck` — Run `tsc --noEmit`
-- `npm run build` — Build for production
+- `npm run dev`: Start Next.js development server
+- `npm test`: Run Vitest unit tests
+- `npm run typecheck`: Run `tsc --noEmit`
+- `npm run build`: Build for production
 
 ## Customizing Game Rules
 

@@ -18,7 +18,7 @@ interface TitleScreenProps {
 }
 
 /**
- * Title Screen: supports switching between Girls in Tech Arcade and Coquette Diary.
+ * Title Screen: supports switching between Pastel Cyber Arcade and Coquette Diary.
  */
 export function TitleScreen({
   year,
@@ -73,12 +73,12 @@ export function TitleScreen({
         </h1>
 
         <p className="mt-1.5 font-arcade text-[10px] text-arcade-magenta glow-magenta">
-          {isDiary ? "coquette journal edition ✦" : "GIRLS IN TECH EDITION"}
+          {isDiary ? "coquette journal edition ✦" : "PASTEL ARCADE EDITION"}
         </p>
 
         <p className="mt-3 max-w-[300px] text-sm text-arcade-text">
           {isDiary
-            ? `Small steps, big dreams — your ${year} coding memories wrapped in blush notes.`
+            ? `Small steps, big dreams, your ${year} coding memories wrapped in blush notes.`
             : `Your ${year} year in code, compiled into a 10-stage pastel cyber arcade recap.`}
         </p>
 
