@@ -7,9 +7,14 @@ import {
 import type { WrapError } from "@/types/github-wrap";
 
 export async function GET(req: NextRequest) {
+  const isSecure =
+    req.headers.get("x-forwarded-proto") === "https" ||
+    req.nextUrl.protocol === "https:";
+
   const token = await getToken({
     req,
     secret: process.env.AUTH_SECRET,
+    secureCookie: isSecure,
   });
 
   const accessToken =
@@ -20,7 +25,7 @@ export async function GET(req: NextRequest) {
       code: "UNAUTHORIZED",
       title: "NO COIN INSERTED",
       message: "You are not signed in with GitHub.",
-      hint: "Press Start to sign in with GitHub, or play Demo Mode.",
+      hint: "Press Start to sign in with GitHub.",
     };
     return NextResponse.json({ ok: false, error }, { status: 401 });
   }
